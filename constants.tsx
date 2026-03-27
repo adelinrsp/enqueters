@@ -337,31 +337,6 @@ export const QUESTIONS_DECOUVERTE: Question[] = [
 
 export const QUESTIONS_RS: Question[] = [
   {
-    id: 'agent_selection',
-    section: 'Identification',
-    text: 'Qui réalise cette étude aujourd\'hui ?',
-    type: 'single',
-    layout: 'grid',
-    options: [
-      { 
-        id: 'morgan_legal', 
-        label: 'Morgan LEGAL', 
-        image: 'https://www.rhonesolairepro.com/wp-content/uploads/2024/09/FXDriant-RSP_portraits-26-scaled-aspect-ratio-160-260.jpg' 
-      },
-      { 
-        id: 'pierre_bourgeois', 
-        label: 'Pierre BOURGEOIS', 
-        image: 'https://www.rhonesolairepro.com/wp-content/uploads/2024/08/FXDriant-RSP_portraits-19-scaled-aspect-ratio-160-260-1.jpg' 
-      },
-      { 
-        id: 'laurent_malerba', 
-        label: 'Laurent MALERBA', 
-        image: 'https://www.rhonesolairepro.com/wp-content/uploads/2024/08/FXDriant-RSP_portraits-9-scaled-aspect-ratio-160-260-4.jpg' 
-      }
-    ],
-    required: true
-  },
-  {
     id: 'social_usage',
     section: 'Perception des Réseaux',
     text: 'Quels réseaux sociaux utilisez-vous régulièrement ?',
